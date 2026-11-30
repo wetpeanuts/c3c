@@ -1,5 +1,10 @@
 # C3C Release Notes
 
+## 0.8.8 Change list
+
+### Stdlib changes
+- Complete libc bindings for POSIX semaphore interfaces, covered `LINUX`, `DARWIN`, `ANDROID`, `FREEBSD`, `OPENBSD` and `NETBSD` platforms.
+
 ## 0.8.7 Change list
 
 ### Changes / improvements
