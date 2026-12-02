@@ -36,7 +36,7 @@ NamedSemState named_state = {
 	},
 };
 
-struct UnnamedSemState @feat(LINUX)
+struct UnnamedSemState @feat(LINUX, FREEBSD)
 {
 	Sem_t sem;
 	bool initialized;
@@ -45,7 +45,7 @@ struct UnnamedSemState @feat(LINUX)
 	TestFn teardown_fn;
 }
 
-UnnamedSemState unnamed_state @feat(LINUX) = {
+UnnamedSemState unnamed_state @feat(LINUX, FREEBSD) = {
 	.setup_fn = fn void()
 	{
 		unnamed_state.initialized = false;
@@ -81,7 +81,7 @@ fn void test_sem_deprecated() @allow_deprecated @feat(DARWIN)
 	assert(libc::errno() == Errno.ENOSYS);
 }
 
-fn void test_sem_named() @feat(DARWIN, LINUX)
+fn void test_sem_named() @feat(DARWIN, LINUX, FREEBSD)
 {
 	test::@setup(named_state.setup_fn, named_state.teardown_fn);
 
@@ -106,7 +106,7 @@ fn void test_sem_named() @feat(DARWIN, LINUX)
 	assert(close_res == 0, "sem_close failed: errno=%d", (int)close_errno);
 }
 
-fn void test_sem_unnamed() @feat(LINUX)
+fn void test_sem_unnamed() @feat(LINUX, FREEBSD)
 {
 	test::@setup(unnamed_state.setup_fn, unnamed_state.teardown_fn);
 
