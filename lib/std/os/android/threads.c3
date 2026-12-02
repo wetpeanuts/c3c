@@ -6,7 +6,7 @@ union Sem_t
 	CUInt[4] __private;
 }
 
-const CUInt SEM_VALUE_MAX = 0x3fffffff;
+const CUInt SEM_VALUE_MAX = 0x3fffffffu;
 const Sem_t* SEM_FAILED = (Sem_t*)(uptr)0;
 
 extern fn Sem_t* sem_open(ZString name, CInt oflag, ...) @deprecated("sem_open is not implemented on Android");

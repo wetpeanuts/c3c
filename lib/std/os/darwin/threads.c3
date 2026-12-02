@@ -2,7 +2,7 @@ module std::thread::os @feat(DARWIN);
 
 typedef Sem_t = CInt;
 
-const CUInt SEM_VALUE_MAX = 32767;
+const CUInt SEM_VALUE_MAX = 32767u;
 const Sem_t* SEM_FAILED = (Sem_t*)(uptr)-1;
 
 extern fn Sem_t* sem_open(ZString name, CInt oflag, ...);

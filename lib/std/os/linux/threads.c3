@@ -7,7 +7,7 @@ union Sem_t
 	CLong __align;
 }
 
-const CUInt SEM_VALUE_MAX = 32767;
+const CUInt SEM_VALUE_MAX = 2147483647u;
 const Sem_t* SEM_FAILED = (Sem_t*)(uptr)0;
 
 extern fn Sem_t* sem_open(ZString name, CInt oflag, ...);
