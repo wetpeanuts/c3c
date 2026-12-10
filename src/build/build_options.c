@@ -2471,6 +2471,7 @@ const char *arch_os_target[ARCH_OS_TARGET_LAST + 1] = {
 		[ELF_AVR] = "elf-avr",
 		[FREEBSD_X86] = "freebsd-x86",
 		[FREEBSD_X64] = "freebsd-x64",
+		[FREEBSD_AARCH64] = "freebsd-aarch64",
 		[IOS_AARCH64] = "ios-aarch64",
 		[IOS_AARCH64_SIM] = "ios-aarch64-sim",
 		[IOS_X64_SIM] = "ios-x64-sim",

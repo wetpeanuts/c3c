@@ -38,6 +38,8 @@ ArchOsTarget default_target = WINDOWS_AARCH64;
 ArchOsTarget default_target = MACOS_AARCH64;
 	#elif defined(__NetBSD__)
 ArchOsTarget default_target = NETBSD_AARCH64;
+	#elif defined(__FreeBSD__)
+ArchOsTarget default_target = FREEBSD_AARCH64;
 	#elif defined(__ANDROID__)
 ArchOsTarget default_target = ANDROID_AARCH64;
 	#elif defined(__linux__) && __linux__
@@ -307,6 +309,7 @@ static LinkLibc libc_from_arch_os(ArchOsTarget target)
 		case ANDROID_X86_64:
 		case FREEBSD_X86:
 		case FREEBSD_X64:
+		case FREEBSD_AARCH64:
 		case IOS_AARCH64:
 		case IOS_AARCH64_SIM:
 		case IOS_X64_SIM:

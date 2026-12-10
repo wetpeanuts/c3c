@@ -1231,6 +1231,7 @@ static char *arch_to_target_triple(ArchOsTarget target, LinuxLibc linux_libc)
 		case MINGW_X64: return "x86_64-w64-windows-gnu";
 		case NETBSD_X64: return "x86_64-pc-netbsd";
 		case FREEBSD_X64: return "x86_64-pc-freebsd";
+		case FREEBSD_AARCH64: return "aarch64-unknown-freebsd";
 		case OPENBSD_X64: return "x86_64-pc-openbsd";
 		case ELF_X64: return "x86_64-unknown-elf";
 		case ANDROID_AARCH64: return "aarch64-linux-android";

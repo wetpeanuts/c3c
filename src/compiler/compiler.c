@@ -1544,6 +1544,7 @@ static int jump_buffer_size(void)
 			// Godbolt test
 			return 25;
 		case FREEBSD_X64:
+		case FREEBSD_AARCH64:
 		case NETBSD_AARCH64:
 		case NETBSD_X64:
 		case OPENBSD_X64:
