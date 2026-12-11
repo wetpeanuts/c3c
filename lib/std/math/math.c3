@@ -370,7 +370,7 @@ macro scalbn(x, int n)
 *>
 macro exp10(x)
 {
-	$if env::POSIX && !env::ANDROID: // Bionic's libm has no exp10.
+	$if env::POSIX && !env::FREEBSD && !env::ANDROID: // Bionic's and FreeBSD's libm has no exp10.
 		return $$exp10(values::promote_int(x));
 	$else
 		var val = values::promote_int(x);
