@@ -370,7 +370,7 @@ macro scalbn(x, int n)
 *>
 macro exp10(x)
 {
-	$if env::POSIX:
+	$if env::POSIX && !env::FREEBSD:
 		return $$exp10(values::promote_int(x));
 	$else
 		var val = values::promote_int(x);
